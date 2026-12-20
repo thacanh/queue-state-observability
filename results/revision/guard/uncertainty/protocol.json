@@ -1,0 +1,614 @@
+{
+  "phase": "uncertainty",
+  "workers": 4,
+  "native_threads": 1,
+  "ram_target_bytes": 4000000000,
+  "bank_sha256": "445df37ed11d9a8f1f85c4c8d8882c4957b8519a4ff7dfcef20e4701abb86338",
+  "checkpoints": {
+    "estimated/42": "c997a5ea4667f5c2f0c5b663a74234621ef93ece5fdac55636308f4e03a6cdbe",
+    "estimated/43": "b0ab43d89aea0836729a44cd5072b7d9f75aa4616975bf4f7dda10c7b4ae2869",
+    "oracle/42": "9d76283ba271ea3e98f674231d08a04a922672ef0deb7d21873129a42f3eb72f",
+    "oracle/43": "bb27b0e1140fba60866826d0c4931e4f1304a9f6369b388a50f9b775f20f0e3c"
+  },
+  "traces": {
+    "d08_10675309": {
+      "load60": "3fc740aae9b88abcd49706dfa908f441301125af124483d6873b1fd745b9251c",
+      "file_sha256": "6c6dd49da3cedebd86d419028ae6df36ebb28d63bad6cda4d4ca701bd0ea5b59"
+    },
+    "d08_10675319": {
+      "load60": "5291c38958c52457570515d5630605c7ac3a771df1253a6a4cf9a7b0336e8b81",
+      "file_sha256": "b523ed42327c68ca4e4d4fd6d98b5b8694fd3e3125c12edf23fa6a89c58f2613"
+    },
+    "d09_10675310": {
+      "load60": "74ea07d9180e16080f98d32c431e147bded10fde23432204e65581fc35dd92ca",
+      "file_sha256": "49c823149411d66568820fe86160d661651c03aee6eec7cde9a8606353304c3d"
+    },
+    "d09_10675311": {
+      "load60": "de5d8f1026e8c5e6c14849cb4387093e472e6601acffe2e84ba892146ec5791b",
+      "file_sha256": "a347c9c9d1269b39880469666c349df3e0e8867695161c7fb6c758da32012a67"
+    },
+    "d12_r00": {
+      "load60": "9938936549a44401d695876ed15bbb82718583a52a52795b1108924655b03084",
+      "file_sha256": "a053c2230cba2a540ebeca23ba46e40e8cb487fe66bbb533c886cb9f723c1c5a"
+    },
+    "d12_r01": {
+      "load60": "6d0232378ff8d871723969fc7ab490aea3d09d757c29246eaeba770207a5ceae",
+      "file_sha256": "877af7aedb7aad61397cb0a10a7522fdd0de7af3afa21310da81820c64c3f4b4"
+    },
+    "d13_r00": {
+      "load60": "cc7c3a55415d2b2a1fdef999c86ad3985f1602247faed883c007220f18ebcb49",
+      "file_sha256": "17728119b8fa9ef57b07071124599164fbdc02d24e1ed3734f3b773a7720360f"
+    },
+    "d13_r01": {
+      "load60": "7079209512ce20585ece2f7c4ae764fac0f5776a02530dfa0143c9b91013fbbb",
+      "file_sha256": "580a97ebdb7e2b621d3182a91c255736e1b014af6b5b9b430abc25e20b9f0539"
+    },
+    "d14_r00": {
+      "load60": "4e28b93a04e21166fb519569839924da476f0ab017468824d9bc8f14f0e38d2b",
+      "file_sha256": "8d586e75b7a388eeb2b4929e54b8196e88e6fbd6fc4d652fe7312d67f043c83a"
+    },
+    "d14_r01": {
+      "load60": "43126613610e9b4e3d62ca3162af91dfbdffcb8067fb1ae4f81527c15def303c",
+      "file_sha256": "00eab9e5aa900d45db6c9537dee6da4f308658810b4f068dc7cb44ffc8a40dd3"
+    }
+  },
+  "reference_sha256": {
+    "queue-state-observability/results/finetuning_comparison/reference/results/paired.csv": "479d6b006ef9f923f159e3bef849f30df6e9e6e2bbd0850138bad4060f386d9b",
+    "queue-state-observability/results/baseline/crossed_observations/factorial_pairs.csv": "9df1bc0bb6d37e274c2388753ac018f6353adc0a99b3e1756b811692b93a7788",
+    "temporal_evaluation/B/replays.csv": "42bfe3bc582ec97b2a0d670b36aa1facead49a4fcead6c848bc6ee1f8bce9c21",
+    "temporal_evaluation/D/replays.csv": "1a8ca58cf767c171de347f4adb78450e045d9340250a91ae0644c9a2c62008a1"
+  },
+  "runner_sha256": "539c7e741ec96602d9e54fbf50085f196966e8f8192d31a4a5f784a952c68195",
+  "guard_kernel_sha256": "e50bed7c1cd47dd06cc334a962b4ba7a1c41c3acb3956140b2094f4e0182e1e8",
+  "archived_kernel_sha256": "cdc75cf365d79b8fd233a3d35265b420ceb749051945596938b25325d336329d",
+  "tasks": {
+    "d08_10675309": [
+      [
+        "load60",
+        "oracle",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "oracle",
+        42,
+        "integrated"
+      ],
+      [
+        "load60",
+        "oracle",
+        43,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "oracle",
+        43,
+        "integrated"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "integrated"
+      ],
+      [
+        "load60",
+        "estimated",
+        43,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        43,
+        "integrated"
+      ]
+    ],
+    "d08_10675319": [
+      [
+        "load60",
+        "oracle",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "oracle",
+        42,
+        "integrated"
+      ],
+      [
+        "load60",
+        "oracle",
+        43,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "oracle",
+        43,
+        "integrated"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "integrated"
+      ],
+      [
+        "load60",
+        "estimated",
+        43,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        43,
+        "integrated"
+      ]
+    ],
+    "d09_10675310": [
+      [
+        "load60",
+        "oracle",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "oracle",
+        42,
+        "integrated"
+      ],
+      [
+        "load60",
+        "oracle",
+        43,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "oracle",
+        43,
+        "integrated"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "integrated"
+      ],
+      [
+        "load60",
+        "estimated",
+        43,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        43,
+        "integrated"
+      ]
+    ],
+    "d09_10675311": [
+      [
+        "load60",
+        "oracle",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "oracle",
+        42,
+        "integrated"
+      ],
+      [
+        "load60",
+        "oracle",
+        43,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "oracle",
+        43,
+        "integrated"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "integrated"
+      ],
+      [
+        "load60",
+        "estimated",
+        43,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        43,
+        "integrated"
+      ]
+    ],
+    "d12_r00": [
+      [
+        "load60",
+        "oracle",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "oracle",
+        42,
+        "integrated"
+      ],
+      [
+        "load60",
+        "oracle",
+        43,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "oracle",
+        43,
+        "integrated"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "integrated"
+      ],
+      [
+        "load60",
+        "estimated",
+        43,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        43,
+        "integrated"
+      ]
+    ],
+    "d12_r01": [
+      [
+        "load60",
+        "oracle",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "oracle",
+        42,
+        "integrated"
+      ],
+      [
+        "load60",
+        "oracle",
+        43,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "oracle",
+        43,
+        "integrated"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "integrated"
+      ],
+      [
+        "load60",
+        "estimated",
+        43,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        43,
+        "integrated"
+      ]
+    ],
+    "d13_r00": [
+      [
+        "load60",
+        "oracle",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "oracle",
+        42,
+        "integrated"
+      ],
+      [
+        "load60",
+        "oracle",
+        43,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "oracle",
+        43,
+        "integrated"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "integrated"
+      ],
+      [
+        "load60",
+        "estimated",
+        43,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        43,
+        "integrated"
+      ]
+    ],
+    "d13_r01": [
+      [
+        "load60",
+        "oracle",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "oracle",
+        42,
+        "integrated"
+      ],
+      [
+        "load60",
+        "oracle",
+        43,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "oracle",
+        43,
+        "integrated"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "integrated"
+      ],
+      [
+        "load60",
+        "estimated",
+        43,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        43,
+        "integrated"
+      ]
+    ],
+    "d14_r00": [
+      [
+        "load60",
+        "oracle",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "oracle",
+        42,
+        "integrated"
+      ],
+      [
+        "load60",
+        "oracle",
+        43,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "oracle",
+        43,
+        "integrated"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "integrated"
+      ],
+      [
+        "load60",
+        "estimated",
+        43,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        43,
+        "integrated"
+      ]
+    ],
+    "d14_r01": [
+      [
+        "load60",
+        "oracle",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "oracle",
+        42,
+        "integrated"
+      ],
+      [
+        "load60",
+        "oracle",
+        43,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "oracle",
+        43,
+        "integrated"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "integrated"
+      ],
+      [
+        "load60",
+        "estimated",
+        43,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        43,
+        "integrated"
+      ]
+    ]
+  },
+  "executions": 80,
+  "trigger": 0.005,
+  "minimum_risk_reduction": 0.005,
+  "miss_budget": 0.005,
+  "policy_input": "estimated",
+  "wait_multiplier": 1.0,
+  "cap_prefix_weighted_quantile": 0.9,
+  "cap_work_seconds": 2.540005780048724,
+  "cdfs": {
+    "max_per_function": null,
+    "seed": 63577,
+    "sample_sizes": [
+      40057,
+      34138,
+      89227,
+      25328,
+      30269,
+      33075,
+      11062,
+      10972,
+      8595,
+      1254,
+      6086,
+      7369,
+      36382,
+      201808,
+      138434,
+      12630,
+      2970,
+      8560,
+      6295,
+      3239,
+      3418,
+      3747,
+      3655,
+      30340,
+      32067,
+      26700,
+      14305,
+      22397,
+      15674,
+      8540
+    ],
+    "sample_sha256": "0c2deaa6377d352a7653d1ecce5373b9edcf0df41f2b7b565c381929ff58a4a3"
+  },
+  "wait_draws": 16,
+  "protocol_note": "No tuning on evaluation outcomes, no training.",
+  "protocol_sha256": "c4aea23a60677981baea89310c4f7940c3d8efd48d978a164a3ed005d0132b26"
+}

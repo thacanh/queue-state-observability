@@ -1,0 +1,50 @@
+{
+  "identity": "c3f39369328218f02a10b219098bad6bc1042c817267ae31d21d5ac4a62c0fc8",
+  "rows_sha256": "40fad08ac85c946517061d36740039f05a8aacaca4536a317200086a4d52c836",
+  "rows": [
+    {
+      "key": "elapsed08",
+      "day": 8,
+      "load": "load60",
+      "training": "earliest_completion",
+      "seed": -1,
+      "view": "oracle-demand",
+      "offered_load": 0.6,
+      "trace_sha256": "ea4cecc4511ff7809a1e45dc7719a41b13e8221ec009191ec284c5a3b59f4635",
+      "model_sha256": "",
+      "reference_reused": false,
+      "intrinsic_floor": 0.001731210718452448,
+      "pooled_floor": 0.001731210718452448,
+      "n": 26571,
+      "violations": 8212,
+      "violation_rate": 0.3090587482593805,
+      "met_budget": false,
+      "mean_ms": 34642.500103697676,
+      "p95_ms": 191881.46746547477,
+      "p99_ms": 252685.02594568222,
+      "schedule_sha256": "c850d5e698d36907d761791763ce7a124df1ec33104e0c7749076277e4af607a"
+    },
+    {
+      "key": "elapsed08",
+      "day": 8,
+      "load": "load60",
+      "training": "slower_ontime_first",
+      "seed": -1,
+      "view": "oracle-demand",
+      "offered_load": 0.6,
+      "trace_sha256": "ea4cecc4511ff7809a1e45dc7719a41b13e8221ec009191ec284c5a3b59f4635",
+      "model_sha256": "",
+      "reference_reused": false,
+      "intrinsic_floor": 0.001731210718452448,
+      "pooled_floor": 0.001731210718452448,
+      "n": 26571,
+      "violations": 1597,
+      "violation_rate": 0.060103119942794776,
+      "met_budget": false,
+      "mean_ms": 3052.3724039382614,
+      "p95_ms": 3617.333333333363,
+      "p99_ms": 40589.884051041176,
+      "schedule_sha256": "df3a31b7da55afdccf57e9d07446aaf43cb7fe7e66771322db367842944c0e27"
+    }
+  ]
+}

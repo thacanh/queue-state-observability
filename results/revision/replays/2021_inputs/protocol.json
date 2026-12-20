@@ -1,0 +1,17 @@
+{
+  "raw_source_sha256": "d56368ef194baa8d418304bd2f87cca67668ced0d117bd89ad4ef3cf836457d2",
+  "parent": "743ea8b4500b284591cae44dc4d20ad6ee9f9171fc29e0421b6749cab5489305",
+  "days": [
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "adapter": "a1c96f885a01b537f36d564c0c035cce51fe4e42d634436e76c423f426e1555a",
+  "historical_generator": "1192b9d22559809a0f157b94bae6690185671e29e8dbc9db0001cd7276b66642",
+  "definition": "Same earliest busiest 180 minutes and independently hash-verified historical 60% inputs. Preserve recorded start offsets, durations, profiles, deadlines and order for natural loads.",
+  "protocol_sha256": "dce09ddae621192a6ebb965fe9a4650675b8122fb37bb9d514863a0c81dc39fb"
+}

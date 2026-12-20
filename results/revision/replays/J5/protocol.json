@@ -1,0 +1,157 @@
+{
+  "stage_manifest": "60c185a622fb01db9310e66817d0cb2f1a7a3237435a81ead543709fe3167d21",
+  "input_adapter_sha256": "a1c96f885a01b537f36d564c0c035cce51fe4e42d634436e76c423f426e1555a",
+  "stage_protocol": "dce09ddae621192a6ebb965fe9a4650675b8122fb37bb9d514863a0c81dc39fb",
+  "checkpoints": {},
+  "question": "Achieved miss upper bound from two feasible non-preemptive FIFO dispatch schedules at matched load",
+  "baselines": "Earliest predicted completion with true demand; if there is an on-time route, second rule uses slowest eligible speed, otherwise earliest completion. Jobs retain arrivals and are never dropped.",
+  "capacity": {
+    "speeds": [
+      1.5,
+      1.0,
+      0.7
+    ],
+    "workers": [
+      4,
+      3,
+      2
+    ]
+  },
+  "phase": "J5",
+  "cap_seconds": 120,
+  "ram_cap_bytes": 6000000000,
+  "workers": 4,
+  "native_threads": 1,
+  "no_training": true,
+  "guards": [
+    0.005,
+    0.005
+  ],
+  "budget": 0.005,
+  "provenance": "d12–d14 prior use unverified; elapsed 7–8 reserved in original transfer protocol",
+  "runner": "052931f730ec2fccb86e656fb600c41207324c796789149c1a6729a9a85e9559",
+  "simulator": {
+    "routing_simulator.py": "cdc75cf365d79b8fd233a3d35265b420ceb749051945596938b25325d336329d",
+    "crossed_router.py": "dfcad4a2ef7378f1a84f0330108d540f5aa2a390f7e5193b1543125bc01d1431",
+    "replay_io.py": "148182abbcfd5749aeb1c48f6e35312896e74eef92c185a47421f089fb9f5de3",
+    "simulation_baselines.py": "060f545fd19a5e5eb9ba69f6efde947c9b3299dc3c1521b4f211f5d91319bebc"
+  },
+  "workload_tasks": {
+    "elapsed07": [
+      [
+        "load60",
+        "earliest_completion",
+        -1,
+        "oracle-demand"
+      ],
+      [
+        "load60",
+        "slower_ontime_first",
+        -1,
+        "oracle-demand"
+      ]
+    ],
+    "elapsed08": [
+      [
+        "load60",
+        "earliest_completion",
+        -1,
+        "oracle-demand"
+      ],
+      [
+        "load60",
+        "slower_ontime_first",
+        -1,
+        "oracle-demand"
+      ]
+    ],
+    "elapsed09": [
+      [
+        "load60",
+        "earliest_completion",
+        -1,
+        "oracle-demand"
+      ],
+      [
+        "load60",
+        "slower_ontime_first",
+        -1,
+        "oracle-demand"
+      ]
+    ],
+    "elapsed10": [
+      [
+        "load60",
+        "earliest_completion",
+        -1,
+        "oracle-demand"
+      ],
+      [
+        "load60",
+        "slower_ontime_first",
+        -1,
+        "oracle-demand"
+      ]
+    ],
+    "elapsed11": [
+      [
+        "load60",
+        "earliest_completion",
+        -1,
+        "oracle-demand"
+      ],
+      [
+        "load60",
+        "slower_ontime_first",
+        -1,
+        "oracle-demand"
+      ]
+    ],
+    "elapsed12": [
+      [
+        "load60",
+        "earliest_completion",
+        -1,
+        "oracle-demand"
+      ],
+      [
+        "load60",
+        "slower_ontime_first",
+        -1,
+        "oracle-demand"
+      ]
+    ],
+    "elapsed13": [
+      [
+        "load60",
+        "earliest_completion",
+        -1,
+        "oracle-demand"
+      ],
+      [
+        "load60",
+        "slower_ontime_first",
+        -1,
+        "oracle-demand"
+      ]
+    ]
+  },
+  "metrics": [
+    "n",
+    "violations",
+    "violation_rate",
+    "met_budget",
+    "mean_ms",
+    "p95_ms",
+    "p99_ms",
+    "overrides",
+    "override_rate",
+    "wait_bias_ms",
+    "wait_MAE_ms",
+    "brier",
+    "direct_saves",
+    "direct_losses"
+  ],
+  "analysis": "Paired differences on the same checkpoint seed and workload; report every day, arm and sign. No retuning.",
+  "protocol_sha256": "c3f39369328218f02a10b219098bad6bc1042c817267ae31d21d5ac4a62c0fc8"
+}

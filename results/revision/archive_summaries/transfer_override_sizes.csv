@@ -1,0 +1,9 @@
+day,mode,override,count,median_demand_s,p95_demand_s
+7,estimated,False,82523,0.001,0.635
+7,estimated,True,2547,0.474,82.57649999999998
+7,oracle,False,82651,0.001,0.632
+7,oracle,True,2419,0.513,112.32
+8,estimated,False,131116,0.015,0.109
+8,estimated,True,1739,4.814,111.94
+8,oracle,False,131345,0.015,0.109
+8,oracle,True,1510,4.988,121.97954999999989

@@ -1,0 +1,119 @@
+{
+  "phase": "uncertainty-probe",
+  "workers": 4,
+  "native_threads": 1,
+  "ram_target_bytes": 4000000000,
+  "bank_sha256": "445df37ed11d9a8f1f85c4c8d8882c4957b8519a4ff7dfcef20e4701abb86338",
+  "checkpoints": {
+    "estimated/42": "c997a5ea4667f5c2f0c5b663a74234621ef93ece5fdac55636308f4e03a6cdbe"
+  },
+  "traces": {
+    "d08_10675309": {
+      "load60": "3fc740aae9b88abcd49706dfa908f441301125af124483d6873b1fd745b9251c",
+      "file_sha256": "6c6dd49da3cedebd86d419028ae6df36ebb28d63bad6cda4d4ca701bd0ea5b59"
+    },
+    "d12_r00": {
+      "load60": "9938936549a44401d695876ed15bbb82718583a52a52795b1108924655b03084",
+      "file_sha256": "a053c2230cba2a540ebeca23ba46e40e8cb487fe66bbb533c886cb9f723c1c5a"
+    }
+  },
+  "reference_sha256": {
+    "queue-state-observability/results/finetuning_comparison/reference/results/paired.csv": "479d6b006ef9f923f159e3bef849f30df6e9e6e2bbd0850138bad4060f386d9b",
+    "queue-state-observability/results/baseline/crossed_observations/factorial_pairs.csv": "9df1bc0bb6d37e274c2388753ac018f6353adc0a99b3e1756b811692b93a7788",
+    "temporal_evaluation/B/replays.csv": "42bfe3bc582ec97b2a0d670b36aa1facead49a4fcead6c848bc6ee1f8bce9c21",
+    "temporal_evaluation/D/replays.csv": "1a8ca58cf767c171de347f4adb78450e045d9340250a91ae0644c9a2c62008a1"
+  },
+  "runner_sha256": "539c7e741ec96602d9e54fbf50085f196966e8f8192d31a4a5f784a952c68195",
+  "guard_kernel_sha256": "e50bed7c1cd47dd06cc334a962b4ba7a1c41c3acb3956140b2094f4e0182e1e8",
+  "archived_kernel_sha256": "cdc75cf365d79b8fd233a3d35265b420ceb749051945596938b25325d336329d",
+  "tasks": {
+    "d08_10675309": [
+      [
+        "load60",
+        "estimated",
+        42,
+        "snapshot"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "integrated"
+      ]
+    ],
+    "d12_r00": [
+      [
+        "load60",
+        "estimated",
+        42,
+        "snapshot"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "sampled_mean"
+      ],
+      [
+        "load60",
+        "estimated",
+        42,
+        "integrated"
+      ]
+    ]
+  },
+  "executions": 6,
+  "trigger": 0.005,
+  "minimum_risk_reduction": 0.005,
+  "miss_budget": 0.005,
+  "policy_input": "estimated",
+  "wait_multiplier": 1.0,
+  "cap_prefix_weighted_quantile": 0.9,
+  "cap_work_seconds": 2.540005780048724,
+  "cdfs": {
+    "max_per_function": null,
+    "seed": 63577,
+    "sample_sizes": [
+      40057,
+      34138,
+      89227,
+      25328,
+      30269,
+      33075,
+      11062,
+      10972,
+      8595,
+      1254,
+      6086,
+      7369,
+      36382,
+      201808,
+      138434,
+      12630,
+      2970,
+      8560,
+      6295,
+      3239,
+      3418,
+      3747,
+      3655,
+      30340,
+      32067,
+      26700,
+      14305,
+      22397,
+      15674,
+      8540
+    ],
+    "sample_sha256": "0c2deaa6377d352a7653d1ecce5373b9edcf0df41f2b7b565c381929ff58a4a3"
+  },
+  "wait_draws": 16,
+  "protocol_note": "No tuning on evaluation outcomes, no training.",
+  "protocol_sha256": "78f32b194ef57fa08dc33d5d76130ceb9e682b27ca62f6869da30abcb428010a"
+}

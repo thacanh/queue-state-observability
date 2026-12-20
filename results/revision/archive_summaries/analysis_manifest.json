@@ -1,0 +1,35 @@
+{
+  "new_replays": 0,
+  "training_jobs": 0,
+  "input_sha256": {
+    "queue-state-observability/results/baseline/crossed_observations/factorial_pairs.csv": "9df1bc0bb6d37e274c2388753ac018f6353adc0a99b3e1756b811692b93a7788",
+    "queue-state-observability/results/finetuning_comparison/reference/results/paired.csv": "479d6b006ef9f923f159e3bef849f30df6e9e6e2bbd0850138bad4060f386d9b",
+    "temporal_evaluation/B/replays.csv": "42bfe3bc582ec97b2a0d670b36aa1facead49a4fcead6c848bc6ee1f8bce9c21",
+    "temporal_evaluation/D/replays.csv": "1a8ca58cf767c171de347f4adb78450e045d9340250a91ae0644c9a2c62008a1",
+    "queue-state-observability/results/baseline/guard_evaluation/paired.csv": "381b6fdd9e435da7c02997d74df5d1e60ed7f3967547c05aa4cedcb9ea8a5f29",
+    "temporal_evaluation/transfer/replays.csv": "b08e1a4415d7218b9e8b37f5a8e2f0ddb4d208970d5331dc224f1242a0d9a454",
+    "queue-state-observability/results/diagnostics/archived_analysis/reserved_window_transfer_telemetry_workload_and_feasibility.csv": "c5ead8c30ad3b35e74bae0c960d2e1181d95e6540383e126228b5978514ea352",
+    "queue-state-observability/results/baseline/guard_evaluation/external/paired_2021.csv": "84bb13f4a1b1a546eea78de8db1b6ef5f159c05864d80fe8fdaeefb9fe7a94e6",
+    "queue-state-observability/results/finetuning_comparison/results/transfer_paired.csv": "c66080d4d95fde71b9ee28f4f0e0812521d4363d5249b47a382cb7b8ff8baa53",
+    "queue-state-observability-assets/diagnostic-replay-inputs.zip": "1bb4b828ca46e8d8075244073ec8e0fe54d80ab6adc80998a18abdac738504f5"
+  },
+  "output_sha256": {
+    "arms_by_day.csv": "6980f7242b03ad1f75b27e942de5c4f8ae3d2c9d1402ce9250bfad6732cdcedb",
+    "attainment_pairs.csv": "f2c19a0a47d6e3e7bf83ebd2cb2c64724f07e77312f333277884f442b8e0128e",
+    "contrasts_by_day.csv": "06126d2684c3e4c7c8e8af42ab42af99cb4a1eb49c67c6d614bd844081780af9",
+    "contrasts_by_day_seed.csv": "b5c2cfee10d58a42ae4b9c5b781ebedd699ebc3a9ceb4e287c8c4f65d8b5c9f0",
+    "contrasts_summary.csv": "7484a769ea9138bce27dfdd41a858a9d84e0f88dee0054bf39eec7741f43d794",
+    "crossed_training_overlap.csv": "7f20777f44460f98770de2a43d9917b144196c3f4306b6def74410eda93bdbe2",
+    "guard_calibration_by_day.csv": "b000a8e4817c68902b21dd178a7bc2bcfd339a26c7a29ada485c1b7e4aea8d78",
+    "reserved_intrinsic_sensitivity.csv": "98b14232af40925d5d2f6e017d6d1530f9bee0bd5ced9187f56f2fd574bdf5f3",
+    "transfer_override_destinations.csv": "3c5e251c4d8ad5b6ad1fe2afff438ef2b013379463fd5786df6b7f52e615b7f2",
+    "transfer_override_downstream_10s.csv": "bd2f630d24c32c830731f1bcd6a17d2afd94e6fca2a4d97d8aadf3ee694a01dc",
+    "transfer_override_sizes.csv": "81fdbf52ed11a9ff6a87d2a4028adb2eb5b3ff17ffbaa11e4a408cbb4a3059fa",
+    "transfer_risk_reliability_by_seed.csv": "efe30dd5c998d087b29474a9e5fb2887a78753463241309c4a0075d68a620f95",
+    "transfer_telemetry_by_seed.csv": "0e00261e8a7c38bf1dd05f51eefcb7c135493bf837480ad4f9a8deaf6f6df2cf",
+    "transfer_telemetry_summary.csv": "f1e7de5cf149026d6e351c2abbd0561b1ba5c8b8ad098d444066033c0cfaddda",
+    "transfer_wait_error_by_function_server.csv": "bb4ee3e115a441d70602b5bb9111cb0223980fba1d047c73e652d3a3bde82d27",
+    "transfer_window_arms.csv": "60d1a4d006e530397bad7b752d816f58fba6e05f37418b483016f88f9b9cd98d",
+    "transfer_window_load_feasibility.csv": "6f3c8af68ccc7b2c6e209442d97c8b304f48fe27f2bf68ca2c02eb662f2dbb5f"
+  }
+}

@@ -1,0 +1,5 @@
+day,mode,n,overrides,local_saves,local_losses,total_miss_delta
+7,estimated,85070,2547,1605,1,13183
+7,oracle,85070,2419,1522,0,12312
+8,estimated,132855,1739,832,3,30490
+8,oracle,132855,1510,696,0,28154

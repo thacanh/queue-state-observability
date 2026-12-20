@@ -4,6 +4,8 @@ Research artifact for *The Role of Queue-State Observability in Deadline-Aware H
 
 The study examines how queue information affects a learned request router and its runtime deadline guard. The oracle observer exposes worker release times in simulation. The estimated observer uses events available at decision time and historical service profiles. The artifact includes the original evaluation, replay on later Azure 2019 days, transfer to Azure 2021, and diagnostics for estimator error, fine-tuning, and workload-level miss budgets.
 
+The revision adds paired replay diagnostics and archived results. See [reproducing the revision analyses](docs/revision.md) for commands and input requirements.
+
 ## 1. Reproduce exhibits from archived outcomes
 
 Use Python 3.13. Create an environment from the checkout root.

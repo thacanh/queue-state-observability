@@ -1,0 +1,25 @@
+{
+  "phase": "J5",
+  "protocol_sha256": "c3f39369328218f02a10b219098bad6bc1042c817267ae31d21d5ac4a62c0fc8",
+  "status": "COMPLETE",
+  "error": null,
+  "completed_utc": "2026-12-17T17:19:51.838261+00:00",
+  "wall_s": 1.8508093000018562,
+  "cpu_s": 1.453125,
+  "peak_rss_bytes": 386723840,
+  "rows_checked": 14,
+  "resumed_rows": 0,
+  "reference_rows": 0,
+  "shards": {
+    "elapsed07.json": "484786b6fcd112250cb0008147c445ed361a9baa6ad42e1312232229f083922b",
+    "elapsed08.json": "463e78efa48917df00ce0c55cbbbf107e2d63b6918bc39fbce579078a2626a10",
+    "elapsed09.json": "97e74cfd382fde1954209011ef1481c3010eb0b74df691ec62c06a270670e2d4",
+    "elapsed10.json": "b390ae2b7a6ad88f2b5a4047b98987bf8d835cb31b5c0a1754e9942fe9cc4140",
+    "elapsed11.json": "65b674947e61bbc564f05064a63e38d71c49c3119aa5c026f8dc349c0e48120c",
+    "elapsed12.json": "82d3b8a6d5431ad695cd415d336d375da94876af9bea8e246bb2f2c2c7bf8f72",
+    "elapsed13.json": "c38e91e1ca6ff74fbcb841a0dedef1516a586b53df7fb9cc2c083e3a71efacf8"
+  },
+  "output_sha256": {
+    "replays.csv": "2d665893fb2df60229c599f263f3086e3165d2c8a0488d516608ab8fd38cb87c"
+  }
+}

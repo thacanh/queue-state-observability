@@ -1,0 +1,16 @@
+{
+  "e5/external/paired_2021.csv": "results/baseline/guard_evaluation/external/paired_2021.csv",
+  "ieee_access_resubmission_review/replays/J4/replays.csv": "results/revision/replays/J4/replays.csv",
+  "queue-state-observability/results/baseline/crossed_observations/factorial_pairs.csv": "results/baseline/crossed_observations/factorial_pairs.csv",
+  "queue-state-observability/results/baseline/guard_evaluation/external/paired_2021.csv": "results/baseline/guard_evaluation/external/paired_2021.csv",
+  "queue-state-observability/results/finetuning_comparison/reference/results/paired.csv": "results/finetuning_comparison/reference/results/paired.csv",
+  "queue-state-observability/results/finetuning_comparison/results/transfer_paired.csv": "results/finetuning_comparison/results/transfer_paired.csv",
+  "supervisor_strengthening/T3/calibration.json": "results/diagnostics/estimator_calibration/calibration.json",
+  "supervisor_strengthening/T3/replays.csv": "results/diagnostics/estimator_calibration/replays.csv",
+  "temporal_evaluation/B/replays.csv": "results/temporal/temporal_evaluation/replays.csv",
+  "temporal_evaluation/D/replays.csv": "results/temporal/crossed_observations/replays.csv",
+  "temporal_evaluation/inputs/2019_R0/manifest.json": "results/temporal/inputs/2019_R0/manifest.json",
+  "temporal_evaluation/inputs/2021_reserved/manifest.json": "results/temporal/inputs/2021_reserved/manifest.json",
+  "temporal_evaluation/protocol.json": "results/temporal/protocol.json",
+  "temporal_evaluation/transfer/replays.csv": "results/temporal/reserved_window_transfer/replays.csv"
+}

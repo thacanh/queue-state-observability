@@ -1,0 +1,1269 @@
+{
+  "parent": "743ea8b4500b284591cae44dc4d20ad6ee9f9171fc29e0421b6749cab5489305",
+  "bank": "445df37ed11d9a8f1f85c4c8d8882c4957b8519a4ff7dfcef20e4701abb86338",
+  "reference_csvs": {
+    "B_initial": "479d6b006ef9f923f159e3bef849f30df6e9e6e2bbd0850138bad4060f386d9b",
+    "D_initial": "9df1bc0bb6d37e274c2388753ac018f6353adc0a99b3e1756b811692b93a7788",
+    "B_later": "42bfe3bc582ec97b2a0d670b36aa1facead49a4fcead6c848bc6ee1f8bce9c21",
+    "D_later": "1a8ca58cf767c171de347f4adb78450e045d9340250a91ae0644c9a2c62008a1"
+  },
+  "source_manifests": {
+    "initial": "d78bd6b5ce938d4bee445fa1343a452a1f113264d72e39f9049558e81224baeb",
+    "later": "b59375f8d7c2f3ed15450f74cce3ef07d862dd97d6a2199f12eeb58bb7c6f833"
+  },
+  "traces": {
+    "d08_10675309": {
+      "trace_sha256": "3fc740aae9b88abcd49706dfa908f441301125af124483d6873b1fd745b9251c",
+      "file_sha256": "6c6dd49da3cedebd86d419028ae6df36ebb28d63bad6cda4d4ca701bd0ea5b59"
+    },
+    "d08_10675319": {
+      "trace_sha256": "5291c38958c52457570515d5630605c7ac3a771df1253a6a4cf9a7b0336e8b81",
+      "file_sha256": "b523ed42327c68ca4e4d4fd6d98b5b8694fd3e3125c12edf23fa6a89c58f2613"
+    },
+    "d08_10675320": {
+      "trace_sha256": "19a8a009f3370cd621b54d73a1b41eb04f8c08b18a86c910718d6a0da43ea0a6",
+      "file_sha256": "b9deec6ecfadec7a2fd2be06e9162ffa13dd5c2e760b163cc5a88ba9add69c11"
+    },
+    "d08_10675321": {
+      "trace_sha256": "906d4406d69868be5294919fcd0ad191ceed3449544e8803f0c5f6cf80a24ff6",
+      "file_sha256": "f6ef5fde84136343ec30b5b9f11c05e6c1088a16c52966d6bd6398d00c24fc5f"
+    },
+    "d08_10675325": {
+      "trace_sha256": "6b016fa4930c081c728ae3bfafc7a2e832e40490a11cede669d414afa6655a04",
+      "file_sha256": "b083efcbcf044b605e1c008f85910bf024f47f3ada003a0fa5a1bc97c8ac734d"
+    },
+    "d09_10675310": {
+      "trace_sha256": "74ea07d9180e16080f98d32c431e147bded10fde23432204e65581fc35dd92ca",
+      "file_sha256": "49c823149411d66568820fe86160d661651c03aee6eec7cde9a8606353304c3d"
+    },
+    "d09_10675311": {
+      "trace_sha256": "de5d8f1026e8c5e6c14849cb4387093e472e6601acffe2e84ba892146ec5791b",
+      "file_sha256": "a347c9c9d1269b39880469666c349df3e0e8867695161c7fb6c758da32012a67"
+    },
+    "d09_10675312": {
+      "trace_sha256": "4036a4afcb84fa085ac688eb32a75ec6181ba41c19d1c8a303b218dca61cdc35",
+      "file_sha256": "f9e378861f2c1ed2669a40b037e6243c95ab0089ee4dd44548c5b21d391eb966"
+    },
+    "d09_10675313": {
+      "trace_sha256": "e9244c092c73e465c1313f2b32c13e373279060ee8b2099620c4b238cbbc4a76",
+      "file_sha256": "e3e07013aac041abffa97dc94d91f1a1d01de189a4fe1ccc65c70a9a9aec6889"
+    },
+    "d09_10675314": {
+      "trace_sha256": "2192387cdea857c9464c1fbfedb46f1529ab349489f60a27fb0aafe4a45a5ec5",
+      "file_sha256": "fbce4d7f7862adee8091d20269f51623be7c1b160f552e4df984f5e82713d7f4"
+    },
+    "d12_r00": {
+      "trace_sha256": "9938936549a44401d695876ed15bbb82718583a52a52795b1108924655b03084",
+      "file_sha256": "a053c2230cba2a540ebeca23ba46e40e8cb487fe66bbb533c886cb9f723c1c5a"
+    },
+    "d12_r01": {
+      "trace_sha256": "6d0232378ff8d871723969fc7ab490aea3d09d757c29246eaeba770207a5ceae",
+      "file_sha256": "877af7aedb7aad61397cb0a10a7522fdd0de7af3afa21310da81820c64c3f4b4"
+    },
+    "d12_r02": {
+      "trace_sha256": "1bd706673e22ad9b598a4d1fd6a798282c856ce7103a4590c4427b64dc91a774",
+      "file_sha256": "e64ae1105c0881429d13c9eec7a15052c095678a136a315fc0fdda3374250e62"
+    },
+    "d12_r03": {
+      "trace_sha256": "499088fae6473a34733b61586ddc55d83219d727d525cf6b0606ab00d37724a2",
+      "file_sha256": "9b72e2cfa2543fed2c11b27dc8825f466257163282c5455b3c59961809dedabc"
+    },
+    "d12_r04": {
+      "trace_sha256": "f1a597d6f1e4907392f5317f95a174cf885b0a65d6d1e4b807a72404c37c94d8",
+      "file_sha256": "88c726372b665ecb4c745895e3293e13fe020edc0ee92229b5e29f3bf4b48b05"
+    },
+    "d13_r00": {
+      "trace_sha256": "cc7c3a55415d2b2a1fdef999c86ad3985f1602247faed883c007220f18ebcb49",
+      "file_sha256": "17728119b8fa9ef57b07071124599164fbdc02d24e1ed3734f3b773a7720360f"
+    },
+    "d13_r01": {
+      "trace_sha256": "7079209512ce20585ece2f7c4ae764fac0f5776a02530dfa0143c9b91013fbbb",
+      "file_sha256": "580a97ebdb7e2b621d3182a91c255736e1b014af6b5b9b430abc25e20b9f0539"
+    },
+    "d13_r02": {
+      "trace_sha256": "e5f30973181a144102b4c953831c023e7ca4f4d5e6aed39afe3ae8f183c892a8",
+      "file_sha256": "facfb83c297692dd6c406d9cde0e02d36ed886516e21e217472999a6ea7c619e"
+    },
+    "d13_r03": {
+      "trace_sha256": "5772a329a275205d519a3bad4fc7526ecac336f818eb118473f88acda904ce80",
+      "file_sha256": "6dd771dbc5d9ab71a670cc4dc6a81a7266c09e01700aa90fdb8344f405dd8020"
+    },
+    "d13_r04": {
+      "trace_sha256": "7a53a6f149780b9fd14be49dd3c44ee510c58a8614231b653fb346860c184167",
+      "file_sha256": "e73dfcc6a2408560a224b439b61927a8c62cd9a2a9ccdfa89b0208ef071d9171"
+    },
+    "d14_r00": {
+      "trace_sha256": "4e28b93a04e21166fb519569839924da476f0ab017468824d9bc8f14f0e38d2b",
+      "file_sha256": "8d586e75b7a388eeb2b4929e54b8196e88e6fbd6fc4d652fe7312d67f043c83a"
+    },
+    "d14_r01": {
+      "trace_sha256": "43126613610e9b4e3d62ca3162af91dfbdffcb8067fb1ae4f81527c15def303c",
+      "file_sha256": "00eab9e5aa900d45db6c9537dee6da4f308658810b4f068dc7cb44ffc8a40dd3"
+    },
+    "d14_r02": {
+      "trace_sha256": "46d19dca7a58646b5717ce18f161d81930b4d05f28637bf6af0f120a6d853b96",
+      "file_sha256": "58b4650372c931f6369c9effb8268163b23a81688ba84dd17cad26f82d39c20f"
+    },
+    "d14_r03": {
+      "trace_sha256": "77ddea530fb87d2614e6785e6206e7914084b9422e885b1d0129084eda4e51ce",
+      "file_sha256": "38b130fb39e537a9bbdcc03af6f746db5c1eddee1f9e52b52ae0578d8a5c315b"
+    },
+    "d14_r04": {
+      "trace_sha256": "c15945be0ede8e9118391070e47f96263fd153df89dc2a964e1718fc0c8c6db0",
+      "file_sha256": "5996323bbba77fa612d68fe9235777dfcd705a35b5d9f5538700e76b3b6275e9"
+    }
+  },
+  "checkpoints": {
+    "oracle/42": "9d76283ba271ea3e98f674231d08a04a922672ef0deb7d21873129a42f3eb72f",
+    "oracle/43": "bb27b0e1140fba60866826d0c4931e4f1304a9f6369b388a50f9b775f20f0e3c",
+    "oracle/44": "57cf7d0f411c85d52316b5c1b4a6d73be61e86a922bbbc52e3cefbf3ed454dbc",
+    "oracle/45": "4a860cad425e4097f75a3edd255a466ea322675a37e95508136328e20f53f427",
+    "oracle/46": "f7ba943e91c6e177fa77b7234ef841e6ffb18e52bec87319c3bacff3ffb80566",
+    "estimated/42": "c997a5ea4667f5c2f0c5b663a74234621ef93ece5fdac55636308f4e03a6cdbe",
+    "estimated/43": "b0ab43d89aea0836729a44cd5072b7d9f75aa4616975bf4f7dda10c7b4ae2869",
+    "estimated/44": "e7901d9f1cb1da696e9bc594b39066a8592bdc63f9465a9498d5c5b43dd60c09",
+    "estimated/45": "21b83fa4223d054e984e9e510d853fe1ad4d30d0a4c9c4c9a91ac695f792d463",
+    "estimated/46": "bfd5e596ace8086aec6912f74e8b716c6cc59685014a320a0411e5cee0683730"
+  },
+  "question": "EO vs archived EE/E- for estimate FT; d13 frozen O- vs E- diagnostics",
+  "d13_metrics": "Routed count, misses, and realized work by function and destination. Aggregate across pairs; compare per-function denominator.",
+  "phase": "J2",
+  "cap_seconds": 240,
+  "ram_cap_bytes": 4000000000,
+  "workers": 4,
+  "native_threads": 1,
+  "no_training": true,
+  "guards": [
+    0.005,
+    0.005
+  ],
+  "budget": 0.005,
+  "provenance": "d12–d14 prior use unverified; elapsed 7–8 reserved in original transfer protocol",
+  "runner": "052931f730ec2fccb86e656fb600c41207324c796789149c1a6729a9a85e9559",
+  "simulator": {
+    "routing_simulator.py": "cdc75cf365d79b8fd233a3d35265b420ceb749051945596938b25325d336329d",
+    "crossed_router.py": "dfcad4a2ef7378f1a84f0330108d540f5aa2a390f7e5193b1543125bc01d1431",
+    "replay_io.py": "148182abbcfd5749aeb1c48f6e35312896e74eef92c185a47421f089fb9f5de3",
+    "simulation_baselines.py": "060f545fd19a5e5eb9ba69f6efde947c9b3299dc3c1521b4f211f5d91319bebc"
+  },
+  "workload_tasks": {
+    "d08_10675309": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ]
+    ],
+    "d08_10675319": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ]
+    ],
+    "d08_10675320": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ]
+    ],
+    "d08_10675321": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ]
+    ],
+    "d08_10675325": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ]
+    ],
+    "d09_10675310": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ]
+    ],
+    "d09_10675311": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ]
+    ],
+    "d09_10675312": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ]
+    ],
+    "d09_10675313": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ]
+    ],
+    "d09_10675314": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ]
+    ],
+    "d12_r00": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ]
+    ],
+    "d12_r01": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ]
+    ],
+    "d12_r02": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ]
+    ],
+    "d12_r03": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ]
+    ],
+    "d12_r04": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ]
+    ],
+    "d13_r00": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ],
+      [
+        "oracle",
+        42,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        42,
+        "E-",
+        true
+      ],
+      [
+        "oracle",
+        43,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        43,
+        "E-",
+        true
+      ],
+      [
+        "oracle",
+        44,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        44,
+        "E-",
+        true
+      ],
+      [
+        "oracle",
+        45,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        45,
+        "E-",
+        true
+      ],
+      [
+        "oracle",
+        46,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        46,
+        "E-",
+        true
+      ]
+    ],
+    "d13_r01": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ],
+      [
+        "oracle",
+        42,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        42,
+        "E-",
+        true
+      ],
+      [
+        "oracle",
+        43,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        43,
+        "E-",
+        true
+      ],
+      [
+        "oracle",
+        44,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        44,
+        "E-",
+        true
+      ],
+      [
+        "oracle",
+        45,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        45,
+        "E-",
+        true
+      ],
+      [
+        "oracle",
+        46,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        46,
+        "E-",
+        true
+      ]
+    ],
+    "d13_r02": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ],
+      [
+        "oracle",
+        42,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        42,
+        "E-",
+        true
+      ],
+      [
+        "oracle",
+        43,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        43,
+        "E-",
+        true
+      ],
+      [
+        "oracle",
+        44,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        44,
+        "E-",
+        true
+      ],
+      [
+        "oracle",
+        45,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        45,
+        "E-",
+        true
+      ],
+      [
+        "oracle",
+        46,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        46,
+        "E-",
+        true
+      ]
+    ],
+    "d13_r03": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ],
+      [
+        "oracle",
+        42,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        42,
+        "E-",
+        true
+      ],
+      [
+        "oracle",
+        43,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        43,
+        "E-",
+        true
+      ],
+      [
+        "oracle",
+        44,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        44,
+        "E-",
+        true
+      ],
+      [
+        "oracle",
+        45,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        45,
+        "E-",
+        true
+      ],
+      [
+        "oracle",
+        46,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        46,
+        "E-",
+        true
+      ]
+    ],
+    "d13_r04": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ],
+      [
+        "oracle",
+        42,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        42,
+        "E-",
+        true
+      ],
+      [
+        "oracle",
+        43,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        43,
+        "E-",
+        true
+      ],
+      [
+        "oracle",
+        44,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        44,
+        "E-",
+        true
+      ],
+      [
+        "oracle",
+        45,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        45,
+        "E-",
+        true
+      ],
+      [
+        "oracle",
+        46,
+        "O-",
+        true
+      ],
+      [
+        "oracle",
+        46,
+        "E-",
+        true
+      ]
+    ],
+    "d14_r00": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ]
+    ],
+    "d14_r01": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ]
+    ],
+    "d14_r02": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ]
+    ],
+    "d14_r03": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ]
+    ],
+    "d14_r04": [
+      [
+        "estimated",
+        42,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        43,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        44,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        45,
+        "EO",
+        false
+      ],
+      [
+        "estimated",
+        46,
+        "EO",
+        false
+      ]
+    ]
+  },
+  "metrics": [
+    "n",
+    "violations",
+    "violation_rate",
+    "met_budget",
+    "mean_ms",
+    "p95_ms",
+    "p99_ms",
+    "overrides",
+    "override_rate",
+    "wait_bias_ms",
+    "wait_MAE_ms",
+    "brier",
+    "direct_saves",
+    "direct_losses"
+  ],
+  "analysis": "Paired differences on the same checkpoint seed and workload; report every day, arm and sign. No retuning.",
+  "protocol_sha256": "c4a575685a05dd5705f987948bcd41ecabcf0981512eba3fd8bbe89dd2118bc6"
+}

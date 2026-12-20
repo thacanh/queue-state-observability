@@ -1,0 +1,25 @@
+{
+  "phase": "J4",
+  "protocol_sha256": "f511e350ecda1840043199a8bf1536e931efad5d03fe9add9c18de843a1ad642",
+  "status": "COMPLETE",
+  "error": null,
+  "completed_utc": "2026-12-17T17:19:38.940469+00:00",
+  "wall_s": 16.849629000000277,
+  "cpu_s": 49.5625,
+  "peak_rss_bytes": 427900928,
+  "rows_checked": 203,
+  "resumed_rows": 0,
+  "reference_rows": 0,
+  "shards": {
+    "elapsed07.json": "b9ec4ee40fe76a61a4870f48b18f234ed90f1c1e1f85769e9cfdbf90a54b18dc",
+    "elapsed08.json": "b946f582de91b86770a63b4efd8a08a6fc81ded61a29801dd6dea2a2a04d79cc",
+    "elapsed09.json": "bff5dfba55d098c22b0ccffc2d7e357f9c147280ed1d076aaebb6c503038f8a2",
+    "elapsed10.json": "9be6b536c51bd529fcfab3f323abaa6f520624958541aec116db2dc0abe711d7",
+    "elapsed11.json": "f54d9832067810bb171c1b610a7717acec66c8a3beca7445d587e1559194d5bf",
+    "elapsed12.json": "362d7c74e60718f582be7c633aa234eed0e5075fbe7f1e4a1a272ce858436a73",
+    "elapsed13.json": "61968bf68e38e4cbc6681f7c0460231f8f3755eb23c625724a48daeceb3c1da0"
+  },
+  "output_sha256": {
+    "replays.csv": "90e3d1e06d7567f4d4c777b89f0c81193537386030c48012f8e105927db1a2e2"
+  }
+}

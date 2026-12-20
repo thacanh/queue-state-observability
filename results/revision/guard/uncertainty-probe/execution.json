@@ -1,0 +1,15 @@
+{
+  "protocol_sha256": "78f32b194ef57fa08dc33d5d76130ceb9e682b27ca62f6869da30abcb428010a",
+  "status": "COMPLETE",
+  "executions": 6,
+  "resumed": 0,
+  "wall_s": 20.03197899999941,
+  "cpu_s": 41.203125,
+  "peak_rss_bytes": 471465984,
+  "outputs": {
+    "day_summary.csv": "ca82c79239e06aaae3b28ead3fa672e6c2c6b3deae615598b1d63bed32e73610",
+    "paired.csv": "edf0caead474cf103a255c4409b4a201b8bd2192434524622d0ecc29cd34a0d7",
+    "replays.csv": "bc68a4650f2888724456b9b7a7f75b2dd4061284d953e7249fe987f09884d425",
+    "telemetry.json": "064e9c653879e495b2b1573c2034983f6da3a4b524143cc63c70447efc929afa"
+  }
+}

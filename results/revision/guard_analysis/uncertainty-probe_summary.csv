@@ -1,0 +1,6 @@
+bank,load,training,treatment,reference,pairs,miss_delta_pp,miss_delta_pp_lower_count,miss_delta_pp_higher_count,p95_delta_ms,p95_delta_ms_lower_count,p95_delta_ms_higher_count,brier_delta,brier_delta_lower_count,brier_delta_higher_count,passes_variant,passes_reference,fail_to_pass,pass_to_fail,candidate_vetoes,overrides_variant,overrides_reference,fallback_lookups,active_wait_lookups
+pilot,load60,estimated,integrated,default,2,-0.0018032970495897045,1,1,-0.258321856077373,1,1,-0.0003621037198141409,2,0,1,0,1,0,0,6729,5731,9576,1149035
+pilot,load60,estimated,integrated,off,2,-0.10161437200458473,2,0,1.1309564779284074,0,2,-0.0026280208747423406,2,0,1,0,1,0,0,6729,0,9576,1149035
+pilot,load60,estimated,integrated,sampled_mean,2,-0.007655672993626093,1,1,-0.5946110723469928,1,0,-0.00039565763009198336,2,0,1,0,1,0,0,6729,5785,9576,1149035
+pilot,load60,estimated,sampled_mean,default,2,0.005852375944036389,1,1,0.33628921626961983,0,2,3.355391027784244e-05,0,2,0,0,0,0,0,5785,5731,9585,1149120
+pilot,load60,estimated,sampled_mean,off,2,-0.09395869901095863,2,0,1.7255675502754002,0,2,-0.0022323632446503575,2,0,0,0,0,0,0,5785,0,9585,1149120

@@ -1,0 +1,10 @@
+{
+  "analysis_sha256": "d437196877d08ac7b1f4788ed83cc2ec3c392dbbdf848b4899a6d2a769771c00",
+  "execution_sha256": "1e0b17e788990f9e4c74d92102a47b9cfd1023cae50d840d4f24b3bd8409ad2b",
+  "csv_sha256": {
+    "natural_transfer_pairs.csv": "ead4956d583f109e9d31c59d5163517194c9b006e97bdd60da544c518a13ae23",
+    "natural_transfer_summary.csv": "1296eaa1f9ad9ff5e98b6a8045617586e6a38d487176aa2065a82f4f53f4efb0",
+    "replays.csv": "90e3d1e06d7567f4d4c777b89f0c81193537386030c48012f8e105927db1a2e2",
+    "transfer_all_windows_by_arm.csv": "721656a9f8ca45db721b8ba04e2276d3d7fa384b31d9a92deacbc70a5c92f197"
+  }
+}

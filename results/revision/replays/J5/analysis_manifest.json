@@ -1,0 +1,9 @@
+{
+  "analysis_sha256": "d437196877d08ac7b1f4788ed83cc2ec3c392dbbdf848b4899a6d2a769771c00",
+  "execution_sha256": "165cdc76caa9682a4cdc25ccaf325ff01da76965ee5564dd60aced0487b85850",
+  "csv_sha256": {
+    "feasibility_brackets.csv": "cd5006f2a9ffebfdab9cb034668a0e7a097871c44892c8756da80e8763613138",
+    "replays.csv": "2d665893fb2df60229c599f263f3086e3165d2c8a0488d516608ab8fd38cb87c",
+    "strongest_observed_brackets.csv": "9f0079bdfc1eee6c4983247f351203b2c8687bd6c3b27ac86ee9211bba721cd0"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "cap": {
+    "protocol_sha256": "4b837e59385bb0afdf309663e6af4288911e29c23061478c3a8e4c641cae921f",
+    "rows": 144,
+    "supervisor_wall_s": 32.683438499996555,
+    "worker_wall_s": 23.51449309999589,
+    "cpu_s": 53.96875,
+    "peak_rss_bytes": 452591616,
+    "witnesses": 4
+  },
+  "cdf": {
+    "protocol_sha256": "cc1d57905bd97f4616c8388aa5d3b5be7668ee444bdc1d1d598dcb88b59a7e4e",
+    "rows": 42,
+    "supervisor_wall_s": 39.92259750000085,
+    "worker_wall_s": 32.72449350000534,
+    "cpu_s": 75.6875,
+    "peak_rss_bytes": 537718784,
+    "witnesses": 2
+  },
+  "uncertainty-probe": {
+    "protocol_sha256": "78f32b194ef57fa08dc33d5d76130ceb9e682b27ca62f6869da30abcb428010a",
+    "rows": 6,
+    "supervisor_wall_s": 25.339093100003083,
+    "worker_wall_s": 20.03197899999941,
+    "cpu_s": 41.203125,
+    "peak_rss_bytes": 471465984,
+    "witnesses": 2
+  },
+  "uncertainty": {
+    "protocol_sha256": "c4aea23a60677981baea89310c4f7940c3d8efd48d978a164a3ed005d0132b26",
+    "rows": 80,
+    "supervisor_wall_s": 124.38711769999645,
+    "worker_wall_s": 117.71022580000135,
+    "cpu_s": 422.171875,
+    "peak_rss_bytes": 533696512,
+    "witnesses": 0,
+    "matching_pilot_repetitions": 4
+  }
+}
