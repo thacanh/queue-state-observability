@@ -6,6 +6,8 @@ The study examines how queue information affects a learned request router and it
 
 The revision adds paired replay diagnostics and archived results. See [reproducing the revision analyses](docs/revision.md) for commands and input requirements.
 
+Version 1.2.0 adds [paired day-level sign checks and the estimator sample-count experiment](results/revision/estimator) for Supplementary Tables S35 and S36. The replay inputs and model weights are unchanged. See the [verification commands](docs/revision.md#day-level-contrasts-and-estimator-history).
+
 ## 1. Reproduce exhibits from archived outcomes
 
 Use Python 3.13. Create an environment from the checkout root.

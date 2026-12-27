@@ -1,0 +1,85 @@
+﻿bank,contrast,metric,unit,day_deltas,days,pairs,replay_weighted,equal_day,extreme,patterns,p_two_sided_conditional
+2019 initial crossed,"Policy E vs O, guard off",violation_rate,pp,d08 +0.22628050 | d09 +0.19798620,2,50,0.21213335047529258,0.21213335047529258,2,4,0.5
+2019 initial crossed,"Policy E vs O, guard off",p95_ms,ms,d08 -35.19909054 | d09 -25.18931969,2,50,-30.194205114093858,-30.194205114093858,2,4,0.5
+2019 initial crossed,"Policy E vs O, guard off",met_budget,pp,d08 -68.00000000 | d09 -64.00000000,2,50,-66.0,-66.0,2,4,0.5
+2019 initial crossed,"Policy E vs O, oracle guard",violation_rate,pp,d08 +0.11720239 | d09 +0.09973973,2,50,0.10847106012909,0.10847106012909,2,4,0.5
+2019 initial crossed,"Policy E vs O, oracle guard",p95_ms,ms,d08 -36.61147704 | d09 -25.11858453,2,50,-30.865030784132035,-30.86503078413204,2,4,0.5
+2019 initial crossed,"Policy E vs O, oracle guard",met_budget,pp,d08 -36.00000000 | d09 -16.00000000,2,50,-26.0,-26.0,2,4,0.5
+2019 initial crossed,"Policy E vs O, estimated guard",violation_rate,pp,d08 +0.19082335 | d09 +0.16636312,2,50,0.17859323724065682,0.1785932372406568,2,4,0.5
+2019 initial crossed,"Policy E vs O, estimated guard",p95_ms,ms,d08 -35.67881399 | d09 -24.82317185,2,50,-30.250992920138078,-30.25099292013808,2,4,0.5
+2019 initial crossed,"Policy E vs O, estimated guard",met_budget,pp,d08 -84.00000000 | d09 -80.00000000,2,50,-82.0,-82.0,2,4,0.5
+2019 initial crossed,"Guard E vs O, oracle policy",violation_rate,pp,d08 +0.05496574 | d09 +0.04922483,2,50,0.052095282498509796,0.052095282498509796,2,4,0.5
+2019 initial crossed,"Guard E vs O, oracle policy",p95_ms,ms,d08 -1.15320768 | d09 -0.94967699,2,50,-1.0514423322232687,-1.0514423322232687,2,4,0.5
+2019 initial crossed,"Guard E vs O, oracle policy",met_budget,pp,d08 -12.00000000 | d09 +0.00000000,2,50,-6.0,-6.0,4,4,1.0
+2019 initial crossed,"Guard E vs O, estimated policy",violation_rate,pp,d08 +0.12858670 | d09 +0.11584822,2,50,0.12221745961007661,0.1222174596100766,2,4,0.5
+2019 initial crossed,"Guard E vs O, estimated policy",p95_ms,ms,d08 -0.22054463 | d09 -0.65426431,2,50,-0.4374044682293106,-0.4374044682293106,2,4,0.5
+2019 initial crossed,"Guard E vs O, estimated policy",met_budget,pp,d08 -60.00000000 | d09 -64.00000000,2,50,-62.0,-62.0,2,4,0.5
+2019 initial crossed,Joint EE vs OO,violation_rate,pp,d08 +0.24578909 | d09 +0.21558795,2,50,0.23068851973916663,0.2306885197391666,2,4,0.5
+2019 initial crossed,Joint EE vs OO,p95_ms,ms,d08 -36.83202166 | d09 -25.77284884,2,50,-31.30243525236135,-31.302435252361345,2,4,0.5
+2019 initial crossed,Joint EE vs OO,met_budget,pp,d08 -96.00000000 | d09 -80.00000000,2,50,-88.0,-88.0,2,4,0.5
+2019 initial crossed,Interaction (EE−EO)−(OE−OO),violation_rate,pp,d08 +0.07362096 | d09 +0.06662340,2,50,0.0701221771115668,0.0701221771115668,2,4,0.5
+2019 initial crossed,Interaction (EE−EO)−(OE−OO),p95_ms,ms,d08 +0.93266305 | d09 +0.29541268,2,50,0.6140378639939581,0.6140378639939581,2,4,0.5
+2019 initial crossed,Interaction (EE−EO)−(OE−OO),met_budget,pp,d08 -48.00000000 | d09 -64.00000000,2,50,-56.0,-56.0,2,4,0.5
+2019 later crossed,"Policy E vs O, guard off",violation_rate,pp,d12 +0.20704622 | d13 -0.38744518 | d14 +0.05831840,3,75,-0.04069351783620001,-0.040693517836200004,8,8,1.0
+2019 later crossed,"Policy E vs O, guard off",p95_ms,ms,d12 -28.01755842 | d13 -19.84720699 | d14 -27.31512216,3,75,-25.059962523936175,-25.059962523936175,2,8,0.25
+2019 later crossed,"Policy E vs O, guard off",met_budget,pp,d12 -4.00000000 | d13 +0.00000000 | d14 -32.00000000,3,75,-12.0,-12.0,4,8,0.5
+2019 later crossed,"Policy E vs O, oracle guard",violation_rate,pp,d12 +0.10637390 | d13 -0.15287644 | d14 +0.00126153,3,75,-0.015080336515578135,-0.015080336515578142,8,8,1.0
+2019 later crossed,"Policy E vs O, oracle guard",p95_ms,ms,d12 -28.20502119 | d13 -4.67068713 | d14 -28.34740180,3,75,-20.407703373758924,-20.407703373758924,2,8,0.25
+2019 later crossed,"Policy E vs O, oracle guard",met_budget,pp,d12 -36.00000000 | d13 +0.00000000 | d14 +0.00000000,3,75,-12.0,-12.0,8,8,1.0
+2019 later crossed,"Policy E vs O, estimated guard",violation_rate,pp,d12 +0.18689157 | d13 -0.22433091 | d14 +0.08355533,3,75,0.015371996537758675,0.015371996537758675,8,8,1.0
+2019 later crossed,"Policy E vs O, estimated guard",p95_ms,ms,d12 -27.31420929 | d13 -17.93904344 | d14 -27.86902929,3,75,-24.374094007682302,-24.374094007682302,2,8,0.25
+2019 later crossed,"Policy E vs O, estimated guard",met_budget,pp,d12 -8.00000000 | d13 +0.00000000 | d14 -32.00000000,3,75,-13.333333333333334,-13.333333333333334,4,8,0.5
+2019 later crossed,"Guard E vs O, oracle policy",violation_rate,pp,d12 +0.05013880 | d13 +0.07122922 | d14 +0.04588360,3,75,0.055750538809805336,0.055750538809805315,2,8,0.25
+2019 later crossed,"Guard E vs O, oracle policy",p95_ms,ms,d12 -1.42454172 | d13 -9.91884483 | d14 -1.38032156,3,75,-4.241236036615473,-4.241236036615473,2,8,0.25
+2019 later crossed,"Guard E vs O, oracle policy",met_budget,pp,d12 -28.00000000 | d13 +0.00000000 | d14 -12.00000000,3,75,-13.333333333333334,-13.333333333333334,4,8,0.5
+2019 later crossed,"Guard E vs O, estimated policy",violation_rate,pp,d12 +0.13065646 | d13 -0.00022525 | d14 +0.12817740,3,75,0.08620287186314216,0.08620287186314213,4,8,0.5
+2019 later crossed,"Guard E vs O, estimated policy",p95_ms,ms,d12 -0.53372983 | d13 -23.18720114 | d14 -0.90194904,3,75,-8.207626670538854,-8.207626670538854,2,8,0.25
+2019 later crossed,"Guard E vs O, estimated policy",met_budget,pp,d12 +0.00000000 | d13 +0.00000000 | d14 -44.00000000,3,75,-14.666666666666666,-14.666666666666666,8,8,1.0
+2019 later crossed,Joint EE vs OO,violation_rate,pp,d12 +0.23703037 | d13 -0.15310169 | d14 +0.12943893,3,75,0.07112253534756399,0.071122535347564,6,8,0.75
+2019 later crossed,Joint EE vs OO,p95_ms,ms,d12 -28.73875102 | d13 -27.85788827 | d14 -29.24935085,3,75,-28.61533004429777,-28.615330044297778,2,8,0.25
+2019 later crossed,Joint EE vs OO,met_budget,pp,d12 -36.00000000 | d13 +0.00000000 | d14 -44.00000000,3,75,-26.666666666666668,-26.666666666666668,4,8,0.5
+2019 later crossed,Interaction (EE−EO)−(OE−OO),violation_rate,pp,d12 +0.08051767 | d13 -0.07145447 | d14 +0.08229380,3,75,0.030452333053336816,0.030452333053336805,4,8,0.5
+2019 later crossed,Interaction (EE−EO)−(OE−OO),p95_ms,ms,d12 +0.89081189 | d13 -13.26835631 | d14 +0.47837252,3,75,-3.9663906339233805,-3.9663906339233805,8,8,1.0
+2019 later crossed,Interaction (EE−EO)−(OE−OO),met_budget,pp,d12 +28.00000000 | d13 +0.00000000 | d14 -32.00000000,3,75,-1.3333333333333333,-1.3333333333333333,8,8,1.0
+2019 initial fine-tuning,"Estimate FT vs oracle FT, guard off",violation_rate,pp,d08 -0.19189738 | d09 -0.19513954,2,295,-0.19360088791367036,-0.19351845994551725,2,4,0.5
+2019 initial fine-tuning,"Estimate FT vs oracle FT, guard off",p95_ms,ms,d08 +30.68502172 | d09 +28.12749503,2,295,29.341236508347762,29.406258373328814,2,4,0.5
+2019 initial fine-tuning,"Estimate FT vs oracle FT, guard off",met_budget,pp,d08 +57.85714286 | d09 +47.74193548,2,295,52.54237288135593,52.79953917050691,2,4,0.5
+2019 initial fine-tuning,"Estimate FT vs oracle FT, guard on",violation_rate,pp,d08 -0.19549951 | d09 -0.20227327,2,295,-0.19905860326561317,-0.19888638891939442,2,4,0.5
+2019 initial fine-tuning,"Estimate FT vs oracle FT, guard on",p95_ms,ms,d08 +29.69083302 | d09 +27.13324588,2,295,28.347016046689358,28.412039448742256,2,4,0.5
+2019 initial fine-tuning,"Estimate FT vs oracle FT, guard on",met_budget,pp,d08 +93.57142857 | d09 +88.38709677,2,295,90.84745762711864,90.97926267281106,2,4,0.5
+2019 initial fine-tuning,"Guard on vs off, estimate FT",violation_rate,pp,d08 -0.08671722 | d09 -0.09164091,2,295,-0.08930424350901008,-0.08917906511751525,2,4,0.5
+2019 initial fine-tuning,"Guard on vs off, estimate FT",p95_ms,ms,d08 -0.55467620 | d09 +0.05867951,2,295,-0.23240455590855966,-0.24799834528816558,4,4,1.0
+2019 initial fine-tuning,"Guard on vs off, estimate FT",met_budget,pp,d08 +37.85714286 | d09 +44.51612903,2,295,41.355932203389834,41.186635944700456,2,4,0.5
+2019 initial fine-tuning,"Guard on vs off, oracle FT",violation_rate,pp,d08 -0.08311509 | d09 -0.08450718,2,295,-0.08384652815706728,-0.08381113614363808,2,4,0.5
+2019 initial fine-tuning,"Guard on vs off, oracle FT",p95_ms,ms,d08 +0.43951249 | d09 +1.05292867,2,295,0.7618159057498406,0.7462205792983906,2,4,0.5
+2019 initial fine-tuning,"Guard on vs off, oracle FT",met_budget,pp,d08 +2.14285714 | d09 +3.87096774,2,295,3.0508474576271185,3.006912442396313,2,4,0.5
+2019 later fine-tuning,"Estimate FT vs oracle FT, guard off",violation_rate,pp,d12 -0.14449655 | d13 -0.13243729 | d14 -0.11042436,3,150,-0.1291194020174278,-0.1291194020174278,2,8,0.25
+2019 later fine-tuning,"Estimate FT vs oracle FT, guard off",p95_ms,ms,d12 +22.90310473 | d13 +28.34932194 | d14 +22.55168400,3,150,24.601370223437147,24.601370223437147,2,8,0.25
+2019 later fine-tuning,"Estimate FT vs oracle FT, guard off",met_budget,pp,d12 +0.00000000 | d13 +0.00000000 | d14 +30.00000000,3,150,10.0,10.0,8,8,1.0
+2019 later fine-tuning,"Estimate FT vs oracle FT, guard on",violation_rate,pp,d12 -0.15384802 | d13 -0.09789860 | d14 -0.11440560,3,150,-0.12205074048252541,-0.1220507404825254,2,8,0.25
+2019 later fine-tuning,"Estimate FT vs oracle FT, guard on",p95_ms,ms,d12 +22.37250888 | d13 +32.54377418 | d14 +21.22628488,3,150,25.380855978734647,25.380855978734644,2,8,0.25
+2019 later fine-tuning,"Estimate FT vs oracle FT, guard on",met_budget,pp,d12 +0.00000000 | d13 +0.00000000 | d14 +28.00000000,3,150,9.333333333333334,9.333333333333334,8,8,1.0
+2019 later fine-tuning,"Guard on vs off, estimate FT",violation_rate,pp,d12 -0.06721723 | d13 -0.02218112 | d14 -0.02251235,3,150,-0.0373035698588842,-0.0373035698588842,2,8,0.25
+2019 later fine-tuning,"Guard on vs off, estimate FT",p95_ms,ms,d12 +1.20864821 | d13 +12.41056501 | d14 +2.33224490,3,150,5.31715270577118,5.31715270577118,2,8,0.25
+2019 later fine-tuning,"Guard on vs off, estimate FT",met_budget,pp,d12 +0.00000000 | d13 +0.00000000 | d14 +8.00000000,3,150,2.6666666666666665,2.6666666666666665,8,8,1.0
+2019 later fine-tuning,"Guard on vs off, oracle FT",violation_rate,pp,d12 -0.05786577 | d13 -0.05671981 | d14 -0.01853111,3,150,-0.044372231393786606,-0.0443722313937866,2,8,0.25
+2019 later fine-tuning,"Guard on vs off, oracle FT",p95_ms,ms,d12 +1.73924406 | d13 +8.21611276 | d14 +3.65764402,3,150,4.537666950473679,4.537666950473679,2,8,0.25
+2019 later fine-tuning,"Guard on vs off, oracle FT",met_budget,pp,d12 +0.00000000 | d13 +0.00000000 | d14 +10.00000000,3,150,3.3333333333333335,3.3333333333333335,8,8,1.0
+2019 initial guard,"Guard on vs off, oracle availability",violation_rate,pp,d08 -0.09712509 | d09 -0.10350216,2,295,-0.10047575377025275,-0.10031362493949565,2,4,0.5
+2019 initial guard,"Guard on vs off, oracle availability",p95_ms,ms,d08 +1.59258250 | d09 +1.99534671,2,295,1.8042043734410866,1.7939646051517242,2,4,0.5
+2019 initial guard,"Guard on vs off, oracle availability",met_budget,pp,d08 +20.00000000 | d09 +38.06451613,2,295,29.491525423728813,29.032258064516128,2,4,0.5
+2019 initial guard,"Guard on vs off, estimated availability",violation_rate,pp,d08 -0.08311509 | d09 -0.08450718,2,295,-0.08384652815706728,-0.08381113614363808,2,4,0.5
+2019 initial guard,"Guard on vs off, estimated availability",p95_ms,ms,d08 +0.43951249 | d09 +1.05292867,2,295,0.7618159057498406,0.7462205792983906,2,4,0.5
+2019 initial guard,"Guard on vs off, estimated availability",met_budget,pp,d08 +2.14285714 | d09 +3.87096774,2,295,3.0508474576271185,3.006912442396313,2,4,0.5
+2021 reserved transfer,"Estimate FT vs oracle FT, guard off",violation_rate,pp,7 -1.40237452 | 8 -1.88551428,2,10,-1.6439443987968185,-1.643944398796819,2,4,0.5
+2021 reserved transfer,"Estimate FT vs oracle FT, guard off",p95_ms,ms,7 +197927.24546945 | 8 -173926.88844846,2,10,12000.178510495405,12000.178510495403,4,4,1.0
+2021 reserved transfer,"Estimate FT vs oracle FT, guard off",met_budget,pp,7 +0.00000000 | 8 +0.00000000,2,10,0.0,0.0,4,4,1.0
+2021 reserved transfer,"Estimate FT vs oracle FT, guard on",violation_rate,pp,7 -0.37851181 | 8 -0.12720635,2,10,-0.25285908329551854,-0.25285908329551854,2,4,0.5
+2021 reserved transfer,"Estimate FT vs oracle FT, guard on",p95_ms,ms,7 -63553.18589207 | 8 -22274.10648696,2,10,-42913.64618951736,-42913.64618951736,2,4,0.5
+2021 reserved transfer,"Estimate FT vs oracle FT, guard on",met_budget,pp,7 +0.00000000 | 8 +0.00000000,2,10,0.0,0.0,4,4,1.0
+2021 reserved transfer,"Guard on vs off, estimate FT",violation_rate,pp,7 +15.49664982 | 8 +22.94983252,2,10,19.223241170988807,19.223241170988807,2,4,0.5
+2021 reserved transfer,"Guard on vs off, estimate FT",p95_ms,ms,7 -1938434.49749748 | 8 +293091.99655312,2,10,-822671.2504721808,-822671.2504721808,4,4,1.0
+2021 reserved transfer,"Guard on vs off, estimate FT",met_budget,pp,7 +0.00000000 | 8 +0.00000000,2,10,0.0,0.0,4,4,1.0
+2021 reserved transfer,"Guard on vs off, oracle FT",violation_rate,pp,7 +14.47278712 | 8 +21.19152459,2,10,17.832155855487507,17.832155855487503,2,4,0.5
+2021 reserved transfer,"Guard on vs off, oracle FT",p95_ms,ms,7 -1676954.06613596 | 8 +141439.21459162,2,10,-767757.4257721681,-767757.4257721681,4,4,1.0
+2021 reserved transfer,"Guard on vs off, oracle FT",met_budget,pp,7 +0.00000000 | 8 +0.00000000,2,10,0.0,0.0,4,4,1.0

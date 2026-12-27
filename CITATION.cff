@@ -2,7 +2,8 @@ cff-version: 1.2.0
 message: "If you use this artifact, please cite this software and the trace providers."
 title: "Queue-State Observability in Deadline-Aware Heterogeneous Request Routing"
 type: software
-version: 1.0.0
+version: 1.2.0
+url: "https://github.com/thacanh/queue-state-observability/releases/tag/v1.2.0"
 authors:
   - family-names: Nguyen
     given-names: Thang Tat

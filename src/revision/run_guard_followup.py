@@ -1,6 +1,7 @@
 """Prepare or execute one named, frozen CPU-only guard comparison."""
 
 import argparse
+import json
 from concurrent.futures import ThreadPoolExecutor
 from itertools import product
 from pathlib import Path
@@ -34,15 +35,19 @@ SUBSET = ("d08_10675309", "d08_10675319", "d09_10675310", "d09_10675311",
           "d12_r00", "d12_r01", "d13_r00", "d13_r01", "d14_r00", "d14_r01")
 PROBE = ("d08_10675309", "d12_r00")
 VARIANTS = {
-    "baseline_witness": DEFAULT, "size_cap": SIZE_CAP, "cdf_512": CDF_ONLY,
+    "estimator_512": DEFAULT, "baseline_witness": DEFAULT, "size_cap": SIZE_CAP, "cdf_512": CDF_ONLY,
     "sampled_mean": SAMPLED_MEAN, "integrated": INTEGRATED, "snapshot": SNAPSHOT,
 }
-BUDGET_LIMIT = {"cap": 180, "cdf": 240, "uncertainty-probe": 240, "uncertainty": 1500}
+BUDGET_LIMIT = {"estimator": 240, "cap": 180, "cdf": 240, "uncertainty-probe": 240, "uncertainty": 1500}
 RAM_LIMIT = 4_000_000_000
 
 
 def cases(phase):
-    if phase == "cap":
+    if phase == "estimator":
+        for key, tasks in cases("cdf"):
+            yield key, [(load, mode, seed, "estimator_512" if arm == "cdf_512" else arm)
+                        for load, mode, seed, arm in tasks]
+    elif phase == "cap":
         for day in DAYS:
             key = f"elapsed{day:02d}"
             runs = list(product(("natural", "load60"), TRAINING, range(42, 47), ("size_cap",)))
@@ -98,6 +103,13 @@ class Setup:
         bank, offsets, _, means = self.bank
         self.scores, self.limit = size_cap(bank, offsets)
         self.cdf = smaller_cdf(bank, offsets) if phase == "cdf" else (bank, offsets)
+        if phase == "estimator":
+            sample, ends = smaller_cdf(bank, offsets)
+            if not np.all(np.diff(ends) == CDF_LIMIT):
+                raise ValueError("Insufficient history for the fixed-size estimator")
+            prefix = np.r_[0., np.cumsum(sample, dtype=np.float64)]
+            means = np.array([sample[i:j].mean() for i, j in zip(ends, ends[1:])])
+            self.estimator = sample, ends, prefix, means
         self.variances = np.array([np.var(bank[left:right]) for left, right in zip(offsets[:-1], offsets[1:])])
         assert np.isfinite(means).all() and np.isfinite(self.variances).all()
         self.model_pairs = sorted({(mode, seed) for group in self.tasks.values() for _, mode, seed, _ in group})
@@ -130,7 +142,7 @@ class Setup:
         for key, group in self.tasks.items():
             for timing, mode, seed, _ in group:
                 self.references(key, timing, mode, seed, traces[key][timing], model_hashes[f"{mode}/{seed}"])
-        return {
+        plan = {
             "phase": self.phase, "workers": 4, "native_threads": 1, "ram_target_bytes": RAM_LIMIT,
             "bank_sha256": self.bank_sha256,
             "checkpoints": model_hashes, "traces": traces,
@@ -148,6 +160,22 @@ class Setup:
             "wait_draws": DRAW_COUNT, "protocol_note": "No tuning on evaluation outcomes, no training.",
         }
 
+        if self.phase == "estimator":
+            archived = core.load(HERE.parents[1] / "results/revision/estimator/runs/protocol.json")
+            plan["cdfs"]["seed"] = None
+            plan["draw_seed"] = CDF_SEED
+            plan["samples_per_function"] = CDF_LIMIT
+            plan["subset_sha256"] = hash_arrays(*self.estimator[:2])
+            plan["estimator_sample_sha256"] = core.stable_hash(
+                [plan["subset_sha256"], hash_arrays(*self.estimator[2:])]
+            )
+            for field in ("tasks", "traces", "checkpoints", "bank_sha256", "reference_sha256",
+                          "draw_seed", "samples_per_function", "subset_sha256", "estimator_sample_sha256",
+                          "trigger", "minimum_risk_reduction", "miss_budget", "policy_input", "cdfs"):
+                if json.loads(json.dumps(plan[field])) != archived[field]:
+                    raise ValueError(f"Archived estimator protocol mismatch: {field}")
+        return plan
+
     def input_data(self, key):
         if not self.inputs_2021:
             return {"load60": self.source.workload(key)}
@@ -162,8 +190,9 @@ class Setup:
         return out
 
     def arguments(self, workload, mode, seed, treatment):
+        history = self.estimator if treatment == "estimator_512" else self.bank
         return (*workload, core.SPEED, core.WORKERS, *self.source.models[mode, seed][:2],
-                0, True, True, 1., *self.bank, .005, .005, VARIANTS[treatment], self.scores,
+                0, True, True, 1., *history, .005, .005, VARIANTS[treatment], self.scores,
                 self.limit, *self.cdf, self.variances, seed, DRAW_COUNT)
 
     def run_one(self, kernel, key, data, case):
@@ -254,11 +283,10 @@ def execute(phase, folder):
     setup = Setup(phase)
     plan = setup.plan()
     # Normalize tuples to their serialized representation for a stable resume identity.
-    import json
     token = core.lock(folder / "protocol.json", json.loads(json.dumps(plan, allow_nan=False)))
     for mode, seed in setup.model_pairs:
         setup.source.checkpoint(mode, seed)
-    kernel = build_kernel()
+    kernel = build_kernel(separate_estimator=phase == "estimator")
     arr = np.array([[0., .02, .05, .02, .1]], dtype=np.float64)
     mode, seed = setup.model_pairs[0]
     fixture = setup.arguments((arr, np.array([0], np.int64), arr[:, 1].copy()), mode, seed, "baseline_witness")
@@ -334,7 +362,6 @@ if __name__ == "__main__":
     parser.add_argument("--worker", action="store_true", help=argparse.SUPPRESS)
     args = parser.parse_args()
     if args.inventory:
-        import json
         print(json.dumps(Setup(args.phase).plan(), indent=2, allow_nan=False))
     elif not args.budget_seconds or not 0 < args.budget_seconds <= BUDGET_LIMIT[args.phase]:
         parser.error(f"Provide a time budget from 1 to {BUDGET_LIMIT[args.phase]} seconds")

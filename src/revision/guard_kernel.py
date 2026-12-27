@@ -136,7 +136,7 @@ def veto_override(choice, proposal, risk, original_risk, score, limit, mode):
     return choice, risk, 0
 
 
-def build_kernel():
+def build_kernel(*, separate_estimator=False):
     """Preserve the archive's routing/calendar code and make only guarded edits."""
     calendar = inspect.getsource(archive.estimated_calendar.py_func).split("\n", 1)[1]
     calendar = change(calendar, "    for j in range(len(workers)):",
@@ -176,6 +176,10 @@ def build_kernel():
         replay, "prefix, means, trigger=.005, reduction=.005):",
         "prefix, means, trigger, reduction, guard_mode, scores, limit, cdf, cdf_offsets, variances, seed, k_draws):",
     )
+    if separate_estimator:
+        # Keep guard decisions and retrospective risk scoring on the full CDF.
+        replay = change(replay, "samples = bank[offsets[group]:offsets[group + 1]]",
+                        "samples = cdf[cdf_offsets[group]:cdf_offsets[group + 1]]")
     replay = change(replay, "    out = np.empty((n, 10))",
                     "    out = np.zeros((n, 15))\n"
                     "    pending_variance = np.zeros(m)\n"
